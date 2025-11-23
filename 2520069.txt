@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student CV Profile</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f4f4f4;
+            color: #333;
+        }
+
+        /* ---------------- VIP HEADER ---------------- */
+        .vip-header {
+            background: #0d0d0d;
+            color: #f1f1f1;
+            padding-bottom: 35px;
+            border-bottom: 3px solid #d4af37;
+        }
+
+        .vip-banner {
+            background: linear-gradient(90deg, #d4af37, #f7e7b3, #d4af37);
+            padding: 30px 20px;
+            text-align: center;
+            color: #0d0d0d;
+        }
+
+        .vip-title {
+            font-size: 3rem;
+            font-weight: 800;
+            letter-spacing: 2px;
+            margin: 0;
+        }
+
+        .vip-subtitle {
+            font-size: 1.2rem;
+            margin-top: 8px;
+            opacity: 0.9;
+        }
+
+        .vip-profile-wrapper {
+            text-align: center;
+            margin-top: -50px;
+        }
+
+        .vip-photo {
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            border: 5px solid #d4af37;
+            box-shadow: 0 0 25px rgba(212, 175, 55, 0.6);
+            object-fit: cover;
+            background: #000;
+        }
+
+        .vip-contact {
+            margin-top: 15px;
+            font-size: 1rem;
+            color: #cccccc;
+        }
+
+        /* ---------------- CONTENT AREA ---------------- */
+        .container {
+            width: 90%;
+            max-width: 900px;
+            margin: 20px auto;
+            background: white;
+            padding: 20px 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #000;
+            border-left: 5px solid #d4af37;
+            padding-left: 10px;
+        }
+
+        .education-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .education-table th,
+        .education-table td {
+            border: 1px solid #999;
+            padding: 10px;
+        }
+
+        .skills-list, .bullet-list {
+            padding-left: 20px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+            background: #111;
+            color: #eee;
+        }
+
+        footer a {
+            color: #d4af37;
+            text-decoration: none;
+        }
+    </style>
+
+</head>
+<body>
+
+    <!-- ================= VIP HEADER ================ -->
+    <header class="vip-header">
+        <div class="vip-banner">
+            <h1 class="vip-title">Muhammad Momin Sajjad Bajwa</h1>
+            <p class="vip-subtitle">Artifical Intelligence.Drone Deployment</p>
+        </div>
+
+        <div class="vip-profile-wrapper">
+            <img src="https://cdn.vectorstock.com/i/500p/54/78/businessman-faceless-avatar-image-vector-51375478.jpg" 
+                 alt="Profile Photo" class="vip-photo">
+
+            <div class="vip-contact">
+                <p>Email:mominbajwa.2095@gmail.com</p>
+                <p>Phone: +92 3131667761</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- ================= MAIN CONTENT ================ -->
+    <div class="container">
+
+        <section>
+            <h2>Objective</h2>
+            <p>
+               Motivated Artificial Intelligence student seeking an internship to apply academic knowledge in Machine LEarning and QGroundControl. Dedicated to writing clean, efficient code and eager to learn new technologies in a professional environment.
+            </p>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Education History</h2>
+            <table class="education-table">
+                <thead>
+                    <tr>
+                        <th>Degree / Level</th>
+                        <th>INSTITUTION</th>
+                        <th>YEAR</th>
+                        <th>STATUS / GRADE </th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>BS Artifical Intelligence</strong></td>
+                        <td>Air University</td>
+                        <td>2022 - Present</td>
+                        <td>In Progress (3.8 GPA)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Intermediate (FSc)</strong></td>
+                        <td>Fazaia MRF College</td>
+                        <td>2020 - 2022</td>
+                        <td>Grade A</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Matriculation</strong></td>
+                        <td>Fazaia MRF College</td>
+                        <td>2018 - 2020</td>
+                        <td>Grade A+</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Experience</h2>
+            <div>
+                <h3>Drone Deployment</h3>
+                <p><em>June 2023 - Present</em></p>
+                <ul>
+                    <li>Drone Maintenance & Technical Skills</li>
+                    <li>Drone Operation & Flight Experience.</li>
+                </ul>
+            </div>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Skills</h2>
+            <ul class="skills-list">
+                <li>HTML5 & CSS3</li>
+                <li>JavaScript (Basic)</li>
+                <li>Python</li>
+                <li>Microsoft Office</li>
+                <li>Communication</li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Courses Taken</h2>
+            <ul class="bullet-list">
+                <li>Introduction to Programming (C++)</li>
+                <li>Industry-Specific Skills</li>
+                <li>Regulatory & Safety Skills</li>
+                <li>Technical & Maintenance Skills</li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Certifications & Awards</h2>
+            <ul class="bullet-list">
+                 <li><strong>EASA A1/A3 & A2 Certificate of Competency (Open Category) (Europe)</li>
+                <li><strong>CAA Pakistan – Remote Pilot Training Certificate</li>
+                <li><strong>CAA Pakistan – RPAS Operator Authorization</li>
+                <li><strong>CAA Pakistan – UAV Registration Certificate</li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Extracurricular Activities</h2>
+            <ul class="bullet-list">
+                <li>Member – Automated Vehicles</li>
+                <li>Member of BMW 50 Anniversary</li>
+                <li>Deligate Of Race Wars in Pakistan</li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>References</h2>
+            <p>Available Email.</p>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2025  Mustafa Hassan. All rights reserved.</p>
+        <p><a href="https://github.com/MustafaHassan786/CV">GitHub</a></p>
+    </footer>
+
+</body>
+</html>
